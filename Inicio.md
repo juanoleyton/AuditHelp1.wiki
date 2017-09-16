@@ -1,0 +1,1 @@
+Contar con una herramienta automatizada, amigable, confiable y adaptable en auditoria que permita optimizar el tiempo de análisis de riesgos e identificación de controles de la norma ISO 27002 a aplicar dentro del proceso de auditoría.
